@@ -1,0 +1,92 @@
+{
+  "sites": [
+    {
+      "name": "ripao",
+      "enable": true,
+      "subscribe": [
+        "https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub"
+      ],
+      "push_to": [
+        "main"
+      ],
+      "check_alive": true,
+      "max_rate": 3.0,
+      "ignore_default_exclude": true
+    },
+    {
+      "name": "pawdroid",
+      "enable": true,
+      "subscribe": [
+        "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub"
+      ],
+      "push_to": [
+        "main"
+      ],
+      "check_alive": true,
+      "max_rate": 3.0,
+      "ignore_default_exclude": true
+    },
+    {
+      "name": "nomorewalls",
+      "enable": true,
+      "subscribe": [
+        "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt"
+      ],
+      "push_to": [
+        "main"
+      ],
+      "check_alive": true,
+      "max_rate": 3.0,
+      "ignore_default_exclude": true
+    },
+    {
+      "name": "mfuu",
+      "enable": true,
+      "subscribe": [
+        "https://raw.githubusercontent.com/mfuu/v2ray/master/sub"
+      ],
+      "push_to": [
+        "main"
+      ],
+      "check_alive": true,
+      "max_rate": 3.0,
+      "ignore_default_exclude": true
+    },
+    {
+      "name": "aiboboxx",
+      "enable": true,
+      "subscribe": [
+        "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/sub"
+      ],
+      "push_to": [
+        "main"
+      ],
+      "check_alive": true,
+      "max_rate": 3.0,
+      "ignore_default_exclude": true
+    }
+  ],
+  "groups": {
+    "main": {
+      "emoji": false,
+      "list_only": true,
+      "targets": {
+        "v2ray": "sub-v2ray"
+      }
+    }
+  },
+  "storage": {
+    "engine": "gist",
+    "items": {
+      "sub-v2ray": {
+        "username": "080808hu",
+        "gist_id": "b965c622b77a2fe177be511a12b20aa5",
+        "filename": "v2ray.txt"
+      }
+    }
+  },
+  "delay": 5000,
+  "crawl": {
+    "enable": false
+  }
+}
