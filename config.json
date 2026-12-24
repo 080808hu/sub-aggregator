@@ -69,19 +69,25 @@
   "groups": {
     "main": {
       "emoji": false,
-      "list_only": true,
+      "list_only": false,
       "targets": {
-        "v2ray": "sub-v2ray"
+        "clash": "sub-clash",
+        "singbox": "sub-singbox"
       }
     }
   },
   "storage": {
     "engine": "gist",
     "items": {
-      "sub-v2ray": {
+      "sub-clash": {
         "username": "080808hu",
         "gist_id": "b965c622b77a2fe177be511a12b20aa5",
-        "filename": "v2ray.txt"
+        "filename": "clash.yaml"
+      },
+      "sub-singbox": {
+        "username": "080808hu",
+        "gist_id": "b965c622b77a2fe177be511a12b20aa5",
+        "filename": "singbox.json"
       }
     }
   },
