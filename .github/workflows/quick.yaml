@@ -1,0 +1,23 @@
+name: QuickCollect
+on:
+  workflow_dispatch:
+env:
+  TZ: Asia/Shanghai
+  GIST_PAT: ${{ secrets.GIST_PAT }}
+  GIST_LINK: ${{ secrets.GIST_LINK }}
+  ENABLE_SPECIAL_PROTOCOLS: ${{ vars.ENABLE_SPECIAL_PROTOCOLS }}
+jobs:
+  process:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+          architecture: "x64"
+          cache: "pip"
+      - run: pip3 install -r requirements.txt
+      - run: python -u subscribe/collect.py --all --overwrite --skip --pages 3
+      - run: date
