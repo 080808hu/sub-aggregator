@@ -82,12 +82,12 @@
       "sub-clash": {
         "username": "080808hu",
         "gist_id": "b965c622b77a2fe177be511a12b20aa5",
-        "filename": "clash.yaml"
+        "filename": "full-clash.yaml"
       },
       "sub-singbox": {
         "username": "080808hu",
         "gist_id": "b965c622b77a2fe177be511a12b20aa5",
-        "filename": "singbox.json"
+        "filename": "full-singbox.json"
       }
     }
   },
